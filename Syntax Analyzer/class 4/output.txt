@@ -1,0 +1,2 @@
+-----Syntax analysis started-----
+for(inti=0;i<10;i=i+1){sum=sum+i;}-----Syntax analysis ended-----
